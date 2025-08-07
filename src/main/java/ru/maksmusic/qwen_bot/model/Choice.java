@@ -1,4 +1,4 @@
-package ru.maksmusic.qwen_bot;
+package ru.maksmusic.qwen_bot.model;
 
 
 import lombok.Data;
